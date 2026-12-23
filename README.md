@@ -4,7 +4,7 @@
 
 **Mobile Team Lead · Senior Flutter Engineer** — Tehran, Iran
 
-[Portfolio](https://me.mjplabs.ir/en/) · [نسخه‌ی فارسی](https://me.mjplabs.ir) · [mahdi@mjplabs.ir](mailto:mahdi@mjplabs.ir) · [CV (PDF)](https://me.mjplabs.ir/cv/mahdi-jamshidpour-cv-en.pdf)
+[Portfolio](https://mahdijamshidpour.ir) · [نسخه‌ی فارسی](https://mahdijamshidpour.ir/fa/) · [mahdi@mjplabs.ir](mailto:mahdi@mjplabs.ir) · [CV (PDF)](https://mahdijamshidpour.ir/cv/mahdi-jamshidpour-cv-en.pdf)
 
 </div>
 
@@ -30,7 +30,7 @@ and helped teams ship steady releases.
 - **[Jarvis Studio](https://studio.mjplabs.ir)** — one web UI for every local AI model: chat, image, video, AI 3D and LLM-written CAD
 - **mjp-labs** — the home lab behind it all: Docker, Nginx Proxy Manager, WireGuard, split DNS, monitoring and a mail server
 
-Most of this code is private; the [portfolio](https://me.mjplabs.ir/en/) has screenshots and write-ups of each project.
+Most of this code is private; the [portfolio](https://mahdijamshidpour.ir) has screenshots and write-ups of each project.
 
 ### Stack
 
