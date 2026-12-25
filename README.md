@@ -2,42 +2,41 @@
 
 # Mahdi Jamshidpour
 
-**Mobile Team Lead · Senior Flutter Engineer** — Tehran, Iran
+**Mobile Team Lead | Senior Mobile Developer**
 
-[Portfolio](https://mahdijamshidpour.ir) · [نسخه‌ی فارسی](https://mahdijamshidpour.ir/fa/) · [mahdi@mjplabs.ir](mailto:mahdi@mjplabs.ir) · [CV (PDF)](https://mahdijamshidpour.ir/cv/mahdi-jamshidpour-cv-en.pdf)
+[Portfolio](https://mahdijamshidpour.ir) · [CV (PDF)](https://mahdijamshidpour.ir/cv/mahdi-jamshidpour-cv-en.pdf) · [LinkedIn](https://www.linkedin.com/in/mahdijamshidpour) · [Email](mailto:mahdijamshidpour@yahoo.com) · [نسخه‌ی فارسی](https://mahdijamshidpour.ir/fa/)
 
 </div>
 
-I lead the mobile team at **Arsham (Gardesh Pay)**, the fintech arm of Tourism Bank, where we build
-**Tobank**, a neobank with 1M+ installs on Cafe Bazaar, on a server-driven UI platform.
 For 7+ years I have built banking, fintech and blockchain apps in Flutter, designed their architecture,
-and helped teams ship steady releases.
+and led teams to steady, predictable releases.
 
 ### Experience
 
 | Years | Role | Company |
 |---|---|---|
-| 2026 – now | Mobile Team Lead | Arsham · Gardesh Pay (Tourism Bank) |
-| 2024 – 2026 | Senior Flutter Developer | Tourism Bank — SDUI, GetX / BLoC / Riverpod |
-| 2022 – 2024 | Senior Flutter Developer | Turpal, Dubai — multi-product apps, 30% faster load |
-| 2021 – 2022 | Mobile / Blockchain Engineer | BitBarg — crypto trading app |
-| 2019 – 2021 | Co-Founder & CTO | Raadmin |
+| 2026 – now | Mobile Team Lead (Tobank) | Arsham (Ideh Pardaz Arsham) |
+| 2024 – 2026 | Senior Flutter Developer | Arsham (Ideh Pardaz Arsham) |
+| 2022 – 2024 | Senior Flutter Developer | Turpal, Dubai |
+| 2021 – 2022 | Mobile Developer / Blockchain Engineer | BitBarg |
+| 2019 – 2021 | Co-Founder & Lead Developer | Raadmin |
 
-### Things I build on my own server
+### Projects
 
-- **[Jarvis 3DP](https://jarvis3dp.mjplabs.ir)** — a bilingual 3D-model store (Vue 3, NestJS, Prisma) with single sign-on and coins for 14 tools
-- **14 make-it-printable tools** — [string art](https://stringart.mjplabs.ir), [lithophane](https://lithophane.mjplabs.ir), [map to 3D](https://map3d.mjplabs.ir), [brick builder](https://legomaker.mjplabs.ir), [mold generator](https://moldgen.mjplabs.ir), [layer lamp](https://layerlamp.mjplabs.ir) and more
-- **[Jarvis Studio](https://studio.mjplabs.ir)** — one web UI for every local AI model: chat, image, video, AI 3D and LLM-written CAD
-- **mjp-labs** — the home lab behind it all: Docker, Nginx Proxy Manager, WireGuard, split DNS, monitoring and a mail server
+- **[Tobank](https://mahdijamshidpour.ir/projects/tobank/)**: Tourism Bank's virtual branch on server-driven UI, 1M+ installs on Cafe Bazaar
+- **[Jarvis 3DP](https://mahdijamshidpour.ir/projects/jarvis3dp/)**: a 3D-model store and 14 tools that turn a photo, a map or a sketch into a printable file
+- **[Jarvis Studio](https://mahdijamshidpour.ir/projects/jarvis-studio/)**: one UI for local AI models: chat, images, video, 3D and CAD on one 16 GB GPU
+- **[MJP Finance](https://mahdijamshidpour.ir/projects/mjp-finance/)**: a personal finance app where bank SMS turn into transactions on their own
+- **[MJP SMS](https://mahdijamshidpour.ir/projects/mjp-sms/)**: a SIM card at home that brings SMS and calls to an app, and lets you chat with Claude over SMS
 
-Most of this code is private; the [portfolio](https://mahdijamshidpour.ir) has screenshots and write-ups of each project.
+Most of this code is private; the [portfolio](https://mahdijamshidpour.ir) has screenshots and a write-up of each project.
 
 ### Stack
 
-`Flutter` `Dart` `Swift` `Kotlin` `BLoC` `Riverpod` `GetX` `Clean Architecture` `SDUI`
-`Vue 3` `TypeScript` `Astro` `PWA` `three.js` `NestJS` `Prisma` `PostgreSQL` `Python` `FastAPI` `Docker` `Nginx` `CI/CD`
+`Flutter` `Dart` `BLoC` `Riverpod` `GetX` `Clean Architecture` `Server-driven UI` `Swift` `Kotlin` `CI/CD` `Claude Code`
+`Vue 3` `TypeScript` `three.js` `NestJS` `PostgreSQL` `Python` `FastAPI` `Docker`
 
 ### Education
 
-M.Sc. Computer Science, Shahid Beheshti University (2021 – 2023) ·
-B.Sc. Materials & Metallurgical Engineering, K. N. Toosi University of Technology (2015 – 2020)
+- M.Sc. Computer Science, Shahid Beheshti University (2021 – 2023)
+- B.Sc. Materials & Metallurgical Engineering, K. N. Toosi University of Technology (2015 – 2020)
