@@ -2,7 +2,7 @@
 
 # Mahdi Jamshidpour
 
-**Mobile Team Lead | Senior Mobile Developer**
+**Mobile Team Lead | Senior Mobile Engineer**
 
 [Portfolio](https://mahdijamshidpour.ir) · [CV (PDF)](https://mahdijamshidpour.ir/cv/mahdi-jamshidpour-cv-en.pdf) · [LinkedIn](https://www.linkedin.com/in/mahdijamshidpour) · [Email](mailto:mahdijamshidpour@yahoo.com) · [نسخه‌ی فارسی](https://mahdijamshidpour.ir/fa/)
 
